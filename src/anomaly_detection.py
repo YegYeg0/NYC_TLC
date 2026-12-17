@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 from sklearn.ensemble import IsolationForest
 from sklearn.preprocessing import StandardScaler
 
-from src import config
+import config
 
 
 def detect_zone_hour_anomalies(train_df: pd.DataFrame):

@@ -12,7 +12,7 @@ from sklearn.metrics import (
 )
 from sklearn.preprocessing import RobustScaler, StandardScaler
 
-from src import config
+import config
 
 try:
     import umap

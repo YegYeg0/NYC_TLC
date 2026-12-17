@@ -1,8 +1,8 @@
 import json
-from src import config
-from src.pipeline import run_preprocessing_and_fe
-from src.pattern_discovery import run_pattern_discovery
-from src.anomaly_detection import detect_zone_hour_anomalies
+import config
+from pipeline import run_preprocessing_and_fe
+from pattern_discovery import run_pattern_discovery
+from anomaly_detection import detect_zone_hour_anomalies
 
 
 def main():

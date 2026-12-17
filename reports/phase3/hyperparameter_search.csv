@@ -1,0 +1,9 @@
+family,parameters,train_MAE,validation_MAE
+Ridge,{'alpha': 0.1},4.937362787121211,4.9218154213753635
+Ridge,{'alpha': 1.0},4.937353174824027,4.921804919450748
+Ridge,{'alpha': 10.0},4.937237023392521,4.921620209776253
+RandomForest,"{'n_estimators': 120, 'max_depth': 16, 'min_samples_leaf': 3, 'max_features': 0.7}",3.0223084568432683,4.4810452255533955
+RandomForest,"{'n_estimators': 120, 'max_depth': 24, 'min_samples_leaf': 6, 'max_features': 0.7}",3.081053622115344,4.479487835073282
+HistGradientBoosting,"{'max_iter': 200, 'learning_rate': 0.05, 'max_leaf_nodes': 15, 'l2_regularization': 0.1}",4.2552710125506,4.557105412158878
+HistGradientBoosting,"{'max_iter': 200, 'learning_rate': 0.08, 'max_leaf_nodes': 31, 'l2_regularization': 0.1}",3.675042893722528,4.4961669773338775
+HistGradientBoosting,"{'max_iter': 350, 'learning_rate': 0.05, 'max_leaf_nodes': 15, 'l2_regularization': 1.0}",4.06367682938678,4.537062483769652
