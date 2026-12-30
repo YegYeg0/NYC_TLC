@@ -1,0 +1,33 @@
+subgroup_type,subgroup,model,n_rows,MAE,RMSE,R2,Bias_PredMinusActual,Shortage_Precision,Shortage_Recall,Shortage_F1
+Time_Regime,00-05 Late Night,RandomForest,6600,1.9813,5.2453,0.4434,0.1326,0.5122,0.6078,0.5559
+Time_Regime,00-05 Late Night,HistGradientBoosting,6600,1.9088,4.4131,0.606,0.1311,0.3522,0.6369,0.4536
+Time_Regime,00-05 Late Night,Ridge,6600,2.6869,7.1308,-0.0286,0.0489,0.2484,0.6674,0.3621
+Time_Regime,00-05 Late Night,Baseline_ZoneWeekendHourMedian,6600,1.5956,3.8954,0.6931,0.0244,0.6911,0.4465,0.5425
+Time_Regime,06-10 Morning Rush,RandomForest,5500,4.431,11.0109,0.8439,-0.1419,0.6395,0.7479,0.6895
+Time_Regime,06-10 Morning Rush,HistGradientBoosting,5500,4.4453,10.5084,0.8578,0.0252,0.6464,0.7069,0.6753
+Time_Regime,06-10 Morning Rush,Ridge,5500,4.7107,11.045,0.8429,0.1497,0.5846,0.7894,0.6718
+Time_Regime,06-10 Morning Rush,Baseline_ZoneWeekendHourMedian,5500,3.9375,9.0442,0.8947,-0.1542,0.7668,0.659,0.7088
+Time_Regime,11-16 Midday,RandomForest,6600,4.4816,9.8641,0.7584,0.084,0.7375,0.3646,0.4879
+Time_Regime,11-16 Midday,HistGradientBoosting,6600,4.4861,9.7216,0.7653,0.099,0.6999,0.3778,0.4908
+Time_Regime,11-16 Midday,Ridge,6600,4.7978,10.2434,0.7394,-0.0516,0.4112,0.5525,0.4715
+Time_Regime,11-16 Midday,Baseline_ZoneWeekendHourMedian,6600,4.2647,9.4182,0.7797,0.148,0.7608,0.3804,0.5072
+Time_Regime,17-18 Evening Rush,RandomForest,2200,5.9177,14.5994,0.8692,-0.2199,0.7992,0.5685,0.6644
+Time_Regime,17-18 Evening Rush,HistGradientBoosting,2200,5.9846,14.1071,0.8779,-0.1505,0.7918,0.5656,0.6599
+Time_Regime,17-18 Evening Rush,Ridge,2200,5.9896,14.3001,0.8745,-0.3472,0.5524,0.6297,0.5886
+Time_Regime,17-18 Evening Rush,Baseline_ZoneWeekendHourMedian,2200,5.5095,13.4221,0.8895,-0.3123,0.8511,0.5831,0.692
+Time_Regime,19-23 Late Evening,RandomForest,5500,6.3754,15.8773,0.8838,-0.1884,0.8564,0.5992,0.7051
+Time_Regime,19-23 Late Evening,HistGradientBoosting,5500,6.3836,15.4478,0.89,-0.1495,0.845,0.6044,0.7047
+Time_Regime,19-23 Late Evening,Ridge,5500,6.8177,16.8491,0.8691,-0.2689,0.6635,0.6379,0.6505
+Time_Regime,19-23 Late Evening,Baseline_ZoneWeekendHourMedian,5500,7.384,19.2306,0.8295,-0.4313,0.8564,0.607,0.7104
+Volume_Tier,Low Activity,RandomForest,8760,0.7609,1.0557,0.1527,0.0562,0.4161,0.3427,0.3759
+Volume_Tier,Low Activity,HistGradientBoosting,8760,0.7755,1.0779,0.1167,0.1143,0.2722,0.3346,0.3002
+Volume_Tier,Low Activity,Ridge,8760,0.9721,1.277,-0.2398,-0.0246,0.2121,0.5753,0.3099
+Volume_Tier,Low Activity,Baseline_ZoneWeekendHourMedian,8760,0.7039,1.1035,0.0742,-0.1128,0.6128,0.2127,0.3158
+Volume_Tier,Medium Activity,RandomForest,8880,1.4962,2.1041,0.5028,0.0004,0.5355,0.4279,0.4757
+Volume_Tier,Medium Activity,HistGradientBoosting,8880,1.5357,2.1711,0.4707,-0.0215,0.4669,0.4255,0.4452
+Volume_Tier,Medium Activity,Ridge,8880,1.734,2.3641,0.3724,-0.0343,0.3449,0.5878,0.4347
+Volume_Tier,Medium Activity,Baseline_ZoneWeekendHourMedian,8880,1.4681,2.1195,0.4955,-0.067,0.6585,0.3398,0.4482
+Volume_Tier,High Activity,RandomForest,8760,10.8627,19.4,0.8545,-0.156,0.7707,0.7836,0.7771
+Volume_Tier,High Activity,HistGradientBoosting,8760,10.7878,18.6836,0.865,-0.0351,0.7675,0.7798,0.7736
+Volume_Tier,High Activity,Ridge,8760,11.6518,20.4025,0.839,-0.1047,0.7537,0.7634,0.7585
+Volume_Tier,High Activity,Baseline_ZoneWeekendHourMedian,8760,10.7151,20.032,0.8448,-0.1354,0.8226,0.7691,0.795

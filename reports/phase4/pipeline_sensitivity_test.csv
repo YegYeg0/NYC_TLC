@@ -1,0 +1,25 @@
+test_slice,model,n_rows,MAE,RMSE,R2,Bias_PredMinusActual,Shortage_Precision,Shortage_Recall,Shortage_F1
+"Full Test (Jan 27-31, all 120h)",RandomForest (Phase 3),26400,4.3602,11.258,0.8531,-0.033,0.6458,0.5915,0.6175
+"Full Test (Jan 27-31, all 120h)",HistGradientBoosting (Phase 3),26400,4.3535,10.8536,0.8635,0.0191,0.5675,0.5872,0.5772
+"Full Test (Jan 27-31, all 120h)",Ridge (Phase 3),26400,4.7721,11.8551,0.8372,-0.0545,0.4297,0.6751,0.5252
+"Full Test (Jan 27-31, all 120h)",Baseline_ZoneWeekendHourMedian,26400,4.2828,11.6219,0.8435,-0.1049,0.7669,0.532,0.6282
+"Full Test (Jan 27-31, all 120h)",RF + lag_168h_was_holiday (Diag),26400,4.387,11.341,0.851,-0.054,0.6441,0.5917,0.6168
+"Full Test (Jan 27-31, all 120h)",HistGB + lag_168h_was_holiday (Diag),26400,4.4701,11.1665,0.8555,0.0668,0.5639,0.5951,0.5791
+Excl. Biased Final Hour (Jan 31 23:00),RandomForest (Phase 3),26180,4.3142,11.1302,0.8561,0.0253,0.6457,0.5919,0.6177
+Excl. Biased Final Hour (Jan 31 23:00),HistGradientBoosting (Phase 3),26180,4.3033,10.7035,0.8669,0.0822,0.5672,0.5875,0.5772
+Excl. Biased Final Hour (Jan 31 23:00),Ridge (Phase 3),26180,4.7206,11.6919,0.8412,0.0055,0.4292,0.6759,0.525
+Excl. Biased Final Hour (Jan 31 23:00),Baseline_ZoneWeekendHourMedian,26180,4.2396,11.5276,0.8456,-0.0574,0.7671,0.5321,0.6283
+Excl. Biased Final Hour (Jan 31 23:00),RF + lag_168h_was_holiday (Diag),26180,4.3392,11.2024,0.8542,0.0047,0.644,0.5921,0.6169
+Excl. Biased Final Hour (Jan 31 23:00),HistGB + lag_168h_was_holiday (Diag),26180,4.4208,11.0256,0.8588,0.1295,0.5636,0.5955,0.5791
+Jan 27 Only (MLK Jr. Day +7d Echo),RandomForest (Phase 3),5280,5.3082,14.6865,0.6636,0.1492,0.57,0.5548,0.5623
+Jan 27 Only (MLK Jr. Day +7d Echo),HistGradientBoosting (Phase 3),5280,5.1152,13.3539,0.7219,0.1796,0.5241,0.5316,0.5279
+Jan 27 Only (MLK Jr. Day +7d Echo),Ridge (Phase 3),5280,5.9671,15.5459,0.6231,0.0209,0.3754,0.6518,0.4764
+Jan 27 Only (MLK Jr. Day +7d Echo),Baseline_ZoneWeekendHourMedian,5280,4.0354,11.1274,0.8069,-0.0968,0.7223,0.5512,0.6253
+Jan 27 Only (MLK Jr. Day +7d Echo),RF + lag_168h_was_holiday (Diag),5280,5.4206,14.8773,0.6548,0.1255,0.5688,0.5592,0.564
+Jan 27 Only (MLK Jr. Day +7d Echo),HistGB + lag_168h_was_holiday (Diag),5280,5.6654,14.1968,0.6857,0.5039,0.5071,0.5432,0.5245
+Jan 28-31 Clean (Non-Echo Weekdays),RandomForest (Phase 3),20900,4.063,10.0342,0.8901,-0.006,0.664,0.6002,0.6305
+Jan 28-31 Clean (Non-Echo Weekdays),HistGradientBoosting (Phase 3),20900,4.0981,9.9226,0.8925,0.0576,0.5766,0.6,0.5881
+Jan 28-31 Clean (Non-Echo Weekdays),Ridge (Phase 3),20900,4.4057,10.4968,0.8797,0.0016,0.4427,0.6813,0.5367
+Jan 28-31 Clean (Non-Echo Weekdays),Baseline_ZoneWeekendHourMedian,20900,4.2912,11.6266,0.8524,-0.0475,0.7783,0.5278,0.629
+Jan 28-31 Clean (Non-Echo Weekdays),RF + lag_168h_was_holiday (Diag),20900,4.066,10.0638,0.8894,-0.0258,0.6622,0.5994,0.6293
+Jan 28-31 Clean (Non-Echo Weekdays),HistGB + lag_168h_was_holiday (Diag),20900,4.1063,10.0676,0.8894,0.0349,0.5765,0.6072,0.5914

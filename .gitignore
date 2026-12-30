@@ -225,7 +225,7 @@ data/*.csv
 data/raw/
 data/processed/
 reports/phase3/*.tex
-src/temp.py
+src/tmp.py
 # Ignore Python virtual environments & cache
 .venv/
 __pycache__/

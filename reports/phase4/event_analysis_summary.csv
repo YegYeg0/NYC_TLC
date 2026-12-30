@@ -1,0 +1,10 @@
+event,window,zone_scope,metric_1_name,metric_1_val,metric_2_name,metric_2_val,metric_3_name,metric_3_val
+MLK Jr. Day & 168h Echo,Normal Mon (Jan 13),Midtown Center,Mean AM Rush (7-9h) NetFlow,236.33,Mean PM Peak (18-20h) NetFlow,-337.33,Daily Pickups,5175.0
+MLK Jr. Day & 168h Echo,MLK Holiday Mon (Jan 20),Midtown Center,Mean AM Rush (7-9h) NetFlow,30.0,Mean PM Peak (18-20h) NetFlow,-90.67,Daily Pickups,3139.0
+MLK Jr. Day & 168h Echo,Post-MLK Mon Echo (Jan 27),Midtown Center,Mean AM Rush (7-9h) NetFlow,245.0,Mean PM Peak (18-20h) NetFlow,-348.33,Daily Pickups,4978.0
+NRF Javits Convention,Pre-Event (Jan 8-11),West Chelsea/Hudson Yards (13-16h),Mean Afternoon NetFlow,4.5,Min Hourly NetFlow,-63.0,Mean Afternoon Pickups/hr,119.12
+NRF Javits Convention,During NRF Show (Jan 12-14),West Chelsea/Hudson Yards (13-16h),Mean Afternoon NetFlow,-183.33,Min Hourly NetFlow,-287.0,Mean Afternoon Pickups/hr,331.08
+NRF Javits Convention,Post-Event (Jan 15-17),West Chelsea/Hudson Yards (13-16h),Mean Afternoon NetFlow,2.58,Min Hourly NetFlow,-25.0,Mean Afternoon Pickups/hr,106.42
+CBD Congestion Pricing (Descriptive Only),"Pre-Jan 5 (Jan 1-4, Holiday Confounded)",All Active Manhattan Zones,Mean Hourly Pickups/Zone,49.02,Mean Pickup Speed (mph),13.04,Mean |NetFlow| per Zone-Hr,17.62
+CBD Congestion Pricing (Descriptive Only),Week 1 Post-Launch (Jan 5-11),All Active Manhattan Zones,Mean Hourly Pickups/Zone,57.57,Mean Pickup Speed (mph),12.52,Mean |NetFlow| per Zone-Hr,22.12
+CBD Congestion Pricing (Descriptive Only),Weeks 2-3 Post-Launch (Jan 12-21),All Active Manhattan Zones,Mean Hourly Pickups/Zone,62.82,Mean Pickup Speed (mph),12.7,Mean |NetFlow| per Zone-Hr,24.38

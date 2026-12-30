@@ -1,0 +1,19 @@
+ablation,model,num_input_cols,val_MAE,val_RMSE,val_R2,delta_MAE_vs_full
+Full Model (254 cols),RandomForest,254,4.4795,11.4398,0.8588,0.0
+Full Model (254 cols),HistGradientBoosting,254,4.5146,11.3372,0.8614,0.0
+Drop Weekly Lag (168h),RandomForest,251,4.8059,12.6489,0.8274,0.3264
+Drop Weekly Lag (168h),HistGradientBoosting,251,4.7132,11.8437,0.8487,0.1986
+"Drop Daily Lags (24h, 48h)",RandomForest,250,4.5473,11.6675,0.8532,0.0678
+"Drop Daily Lags (24h, 48h)",HistGradientBoosting,250,4.5322,11.3012,0.8622,0.0176
+Drop Short Lags & Momentum (1-3h),RandomForest,247,4.5542,11.7173,0.8519,0.0747
+Drop Short Lags & Momentum (1-3h),HistGradientBoosting,247,4.5896,11.5232,0.8568,0.075
+"Drop Rolling Stats (3h, 24h)",RandomForest,250,4.4997,11.4851,0.8577,0.0202
+"Drop Rolling Stats (3h, 24h)",HistGradientBoosting,250,4.5176,11.3195,0.8618,0.003
+Drop Spatial Spillover,RandomForest,251,4.5001,11.493,0.8575,0.0206
+Drop Spatial Spillover,HistGradientBoosting,251,4.5052,11.2275,0.864,-0.0094
+Drop Completed-Trip Traffic,RandomForest,252,4.4796,11.4656,0.8582,0.0001
+Drop Completed-Trip Traffic,HistGradientBoosting,252,4.4946,11.2244,0.8641,-0.02
+Drop Cyclical Encodings (sin/cos),RandomForest,250,4.5071,11.5358,0.8565,0.0276
+Drop Cyclical Encodings (sin/cos),HistGradientBoosting,250,4.5134,11.3325,0.8615,-0.0012
+Drop Zone One-Hot (220 cols),RandomForest,34,4.4841,11.4841,0.8577,0.0046
+Drop Zone One-Hot (220 cols),HistGradientBoosting,34,4.5282,11.3833,0.8602,0.0136

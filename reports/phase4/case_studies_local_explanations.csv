@@ -1,0 +1,7 @@
+case_type,hour_ts,Zone,Borough,cluster_name,actual_net_flow,rf_pred,signed_error,lag_1h,lag_24h,lag_168h,lag_168h_was_holiday,contrib_Weekly_Lag_168h,contrib_Daily_Lags_24_48h,contrib_Short_Lags_1_3h_Momentum,contrib_Rolling_Stats_3h_24h,contrib_Calendar_Cyclical,contrib_Spatial_Spillover,contrib_Traffic_Completed_Lag1h,contrib_Zone_Identity_Static
+Accurate Peak Surplus,2025-01-30 21:00:00,Yorkville East,Manhattan,Dense residential,137,136.72,-0.28,91.0,144.0,168.0,0,45.03,18.52,62.89,2.6,1.83,0.09,-0.57,0.0
+Accurate Peak Shortage,2025-01-31 07:00:00,Yorkville West,Manhattan,Dense residential,-103,-102.69,0.31,-54.0,-114.0,-103.0,0,-52.93,-22.75,-26.61,-5.3,-3.35,-11.24,-3.27,-0.0
+Severe Error: MLK Lag-168h Echo,2025-01-27 07:00:00,Midtown Center,Manhattan,Office / commuter hubs,227,30.67,-196.33,69.0,6.0,20.0,1,2.47,0.36,22.2,-0.22,0.68,0.24,0.26,-0.0
+Severe Error: Lincoln Sq 9PM Event,2025-01-30 21:00:00,Lincoln Square East,Manhattan,Office / commuter hubs,-418,-221.21,196.79,-42.0,-367.0,-309.0,0,-110.89,-88.96,-49.77,-35.51,-2.79,-0.41,-0.23,-0.0
+Borderline: False Shortage Alarm,2025-01-27 07:00:00,Times Sq/Theatre District,Manhattan,Transit / nightlife,85,-10.18,-95.18,40.0,-42.0,-43.0,1,-13.91,-14.66,27.42,-0.22,-0.52,0.02,-0.22,0.54
+Borderline: Missed Shortage,2025-01-27 15:00:00,Lenox Hill East,Manhattan,Office / commuter hubs,-63,13.69,76.69,-39.0,36.0,26.0,1,15.21,11.55,-4.25,-0.6,0.32,0.13,2.12,0.0

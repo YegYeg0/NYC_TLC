@@ -1,0 +1,4 @@
+anomaly_class,n_rows,mean_abs_netflow,rf_MAE,baseline_MAE
+Data Artifact (Jan 31 23:00 Month-End Truncation),220,17.12,9.8374,9.4227
+Normal Zone-Hour,26173,9.41,4.3053,4.2279
+Real Event / Demand Shock Candidate,7,75.43,37.3919,48.2857
